@@ -1,0 +1,501 @@
+type,place,time,id,status,code
+Feature,"59 km SSE of Boca de Yuma, Dominican Republic",1796575483970,pr71540928,reviewed,71540928
+Feature,Antarctic Peninsula,1796573868233,us6000ug4m,reviewed,6000ug4m
+Feature,"52 km NNW of Pante Makasar, Timor Leste",1796565044061,us6000ug40,reviewed,6000ug40
+Feature,"39 km W of Mentone, Texas",1796564965130,us6000ug43,reviewed,6000ug43
+Feature,"249 km ESE of Tadine, New Caledonia",1796561258883,us6000ug3n,reviewed,6000ug3n
+Feature,D'Entrecasteaux Islands region,1796559693670,us6000ug3j,reviewed,6000ug3j
+Feature,D'Entrecasteaux Islands region,1796559468594,us6000ug3i,reviewed,6000ug3i
+Feature,D'Entrecasteaux Islands region,1796557227895,us6000ug3f,reviewed,6000ug3f
+Feature,"54 km SSE of Denali National Park, Alaska",1796554501861,aka2026yczgmi,automatic,a2026yczgmi
+Feature,Fiji region,1796551206288,us6000ug3a,reviewed,6000ug3a
+Feature,"293 km SW of Gizo, Solomon Islands",1796548344603,us6000ug36,reviewed,6000ug36
+Feature,"21 km ENE of La Playa, Mexico",1796546548447,us6000ug32,reviewed,6000ug32
+Feature,"101 km N of Baukau, Timor Leste",1796541349423,us6000ug2p,reviewed,6000ug2p
+Feature,"73 km N of Cruz Bay, U.S. Virgin Islands",1796540253410,pr71540913,reviewed,71540913
+Feature,"32 km S of Circle, Alaska",1796539582280,aka2026ycqzae,automatic,a2026ycqzae
+Feature,"108 km NNE of Bangkalan, Indonesia",1796536999431,us6000ug1q,reviewed,6000ug1q
+Feature,"285 km ESE of Attu Station, Alaska",1796535195142,us6000ug1u,reviewed,6000ug1u
+Feature,"51 km E of Ugashik, Alaska",1796533752213,aka2026ycnstm,automatic,a2026ycnstm
+Feature,"125 km S of Unalaska, Alaska",1796533728528,us6000ug1r,reviewed,6000ug1r
+Feature,"31 km SSE of Perryville, Alaska",1796527729357,aka2026yckjsb,automatic,a2026yckjsb
+Feature,"79 km SE of Cantwell, Alaska",1796526385932,aka2026ycjqia,automatic,a2026ycjqia
+Feature,"34 km S of Circle, Alaska",1796524087366,aka2026ycijgx,automatic,a2026ycijgx
+Feature,"34 km NE of Girdwood, Alaska",1796523276577,aka2026ychxkd,automatic,a2026ychxkd
+Feature,"29 km S of Circle, Alaska",1796521712282,aka2026ychaxe,reviewed,a2026ychaxe
+Feature,"43 km W of Cantwell, Alaska",1796520153847,aka2026ycgegf,automatic,a2026ycgegf
+Feature,"11 km N of Eureka Roadhouse, Alaska",1796515967979,aka2026ycdvpl,automatic,a2026ycdvpl
+Feature,"13 km W of Stanton, Texas",1796515737887,tx2026xyhlmf,reviewed,2026xyhlmf
+Feature,"236 km WSW of Adak, Alaska",1796513067998,aka2026yccfvz,reviewed,a2026yccfvz
+Feature,"92 km WSW of Sarupathar, India",1796511310097,us6000ug0b,reviewed,6000ug0b
+Feature,"29 km WSW of Stella, Puerto Rico",1796510733110,pr71540888,reviewed,71540888
+Feature,"92 km SW of Modisi, Indonesia",1796509426613,us6000ug08,reviewed,6000ug08
+Feature,"13 km WSW of Yablochnyy, Russia",1796507757731,us6000ug01,reviewed,6000ug01
+Feature,"88 km NW of Campo Verde, Peru",1796507739475,us6000ug04,reviewed,6000ug04
+Feature,"52 km NNE of Calama, Chile",1796505897836,us6000ufzs,reviewed,6000ufzs
+Feature,"37 km WSW of Monument, New Mexico",1796505874709,us6000ufzp,reviewed,6000ufzp
+Feature,"54 km WNW of Anchor Point, Alaska",1796505857658,aka2026ybyfrc,automatic,a2026ybyfrc
+Feature,"64 km ESE of Pope-Vannoy Landing, Alaska",1796505651666,aka2026ybycwd,automatic,a2026ybycwd
+Feature,"103 km NNE of Tatsugō, Japan",1796502518763,us6000ufzl,reviewed,6000ufzl
+Feature,"13 km NNE of Susitna North, Alaska",1796501714806,aka2026ybvxuq,automatic,a2026ybvxuq
+Feature,"52 km ENE of Pedro Bay, Alaska",1796499780780,aka2026ybuvvr,automatic,a2026ybuvvr
+Feature,south of the Kermadec Islands,1796498557150,us6000ufz5,reviewed,6000ufz5
+Feature,"19 km W of Ashkāsham, Afghanistan",1796495984382,us6000ufys,reviewed,6000ufys
+Feature,"142 km SSE of Nikolski, Alaska",1796495600780,aka2026ybsmwj,reviewed,a2026ybsmwj
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796495019336,aka2026ybsfaj,reviewed,a2026ybsfaj
+Feature,"10 km WSW of Manhattan Beach, CA",1796489458050,ci41585872,reviewed,41585872
+Feature,"184 km ESE of Labasa, Fiji",1796489343935,us6000ufy6,reviewed,6000ufy6
+Feature,"83 km SSE of Mil’kovo, Russia",1796485513519,us6000ufxr,reviewed,6000ufxr
+Feature,"9 km WSW of Hermosa Beach, CA",1796483779790,ci41585784,reviewed,41585784
+Feature,"281 km ESE of Attu Station, Alaska",1796481475188,us6000ufya,reviewed,6000ufya
+Feature,"8 km E of Pāhala, Hawaii",1796480459380,hv75080572,automatic,75080572
+Feature,"272 km WSW of Adak, Alaska",1796479006230,us6000ufy9,reviewed,6000ufy9
+Feature,"96 km SE of Ozernovskiy, Russia",1796478959572,us6000ufxa,reviewed,6000ufxa
+Feature,"28 km WSW of Nanwalek, Alaska",1796477921406,aka2026ybirwg,automatic,a2026ybirwg
+Feature,"237 km SSE of Sarangani, Philippines",1796475982298,us6000ufx6,reviewed,6000ufx6
+Feature,"267 km ESE of Attu Station, Alaska",1796475593452,aka2026ybhkqe,reviewed,a2026ybhkqe
+Feature,"55 km NNE of Tocopilla, Chile",1796474815631,us6000ufx5,reviewed,6000ufx5
+Feature,"236 km WSW of Adak, Alaska",1796474112526,aka2026ybgoxv,reviewed,a2026ybgoxv
+Feature,"62 km NNE of Punta Cana, Dominican Republic",1796471679410,pr71540873,reviewed,71540873
+Feature,"40 km SSE of San Mateo del Mar, Mexico",1796467251235,us6000ufwu,reviewed,6000ufwu
+Feature,South Sandwich Islands region,1796462260229,us6000ufwp,reviewed,6000ufwp
+Feature,"23 km W of Palora, Ecuador",1796461924372,us6000ufwi,reviewed,6000ufwi
+Feature,"235 km WSW of Adak, Alaska",1796460275841,us6000ufy5,reviewed,6000ufy5
+Feature,"234 km WSW of Adak, Alaska",1796458147960,us6000ufy4,reviewed,6000ufy4
+Feature,"274 km ESE of Attu Station, Alaska",1796457974448,us6000ufy1,reviewed,6000ufy1
+Feature,"240 km WSW of Adak, Alaska",1796457430700,us6000ufy0,reviewed,6000ufy0
+Feature,"131 km S of Severo-Kuril’sk, Russia",1796454756496,us6000ufw1,reviewed,6000ufw1
+Feature,"235 km WSW of Adak, Alaska",1796453991253,us6000ufxy,reviewed,6000ufxy
+Feature,"234 km WSW of Adak, Alaska",1796452761790,us6000ufxx,reviewed,6000ufxx
+Feature,southern East Pacific Rise,1796449775412,us6000ufvn,reviewed,6000ufvn
+Feature,"36 km N of Cruz Bay, U.S. Virgin Islands",1796449087210,pr71540838,reviewed,71540838
+Feature,"77 km ESE of Pangai, Tonga",1796444142745,us6000ufuz,reviewed,6000ufuz
+Feature,"249 km SE of Chiniak, Alaska",1796443672027,aka2026yapoxo,reviewed,a2026yapoxo
+Feature,"232 km E of Lospalos, Timor Leste",1796441798309,us6000ufuw,reviewed,6000ufuw
+Feature,"38 km W of Adak, Alaska",1796439849349,aka2026yanntv,reviewed,a2026yanntv
+Feature,"12 km NNW of Wai‘ōhinu, Hawaii",1796439771850,hv75080437,automatic,75080437
+Feature,"77 km SSW of Severo-Kuril’sk, Russia",1796438190262,us6000ufui,reviewed,6000ufui
+Feature,"92 km NNW of Hirara, Japan",1796435725543,us6000ufua,reviewed,6000ufua
+Feature,"126 km S of Unalaska, Alaska",1796435486974,aka2026yalcqa,reviewed,a2026yalcqa
+Feature,"281 km ESE of Attu Station, Alaska",1796434704345,aka2026yakrpn,reviewed,a2026yakrpn
+Feature,"16 km SW of Susitna, Alaska",1796432927420,aka2026yajqdj,automatic,a2026yajqdj
+Feature,"9 km W of Anchor Point, Alaska",1796432465770,aka2026yajldb,automatic,a2026yajldb
+Feature,"6 km E of Calumet, Oklahoma",1796430436449,ok2026xtoy,reviewed,2026xtoy
+Feature,"235 km WSW of Adak, Alaska",1796429546929,us6000ufvc,reviewed,6000ufvc
+Feature,"31 km N of Paxson, Alaska",1796428698852,aka2026yahiql,automatic,a2026yahiql
+Feature,"36 km SSW of Covenant Life, Alaska",1796428249708,aka2026yahchd,reviewed,a2026yahchd
+Feature,"4 km SSE of Pāhala, Hawaii",1796427897660,hv75080372,automatic,75080372
+Feature,"40 km SSW of Covenant Life, Alaska",1796425855914,aka2026yaftsd,reviewed,a2026yaftsd
+Feature,"22 km NNE of Vieques, Puerto Rico",1796424124390,pr71540818,reviewed,71540818
+Feature,Fiji region,1796422557515,us6000ufsm,reviewed,6000ufsm
+Feature,"26 km ESE of Kasilof, Alaska",1796420962648,aka2026yadaui,automatic,a2026yadaui
+Feature,"28 km S of Pandeglang, Indonesia",1796420270242,us6000ufsb,reviewed,6000ufsb
+Feature,"3 km SE of Aromas, CA",1796412569830,nc75473696,automatic,75473696
+Feature,"6 km S of Lampitak, Philippines",1796410453277,us6000ufq1,reviewed,6000ufq1
+Feature,Prince Edward Islands region,1796409030971,us6000ufpy,reviewed,6000ufpy
+Feature,"132 km SE of Kuril’sk, Russia",1796407650305,us6000ufpv,reviewed,6000ufpv
+Feature,"157 km SSE of Nikolski, Alaska",1796403326517,us6000ufse,reviewed,6000ufse
+Feature,"259 km ESE of Attu Station, Alaska",1796402353850,us6000ufza,reviewed,6000ufza
+Feature,"139 km S of Unalaska, Alaska",1796402250164,aka2026xzspho,reviewed,a2026xzspho
+Feature,"38 km W of Adak, Alaska",1796401286373,us6000ufrr,reviewed,6000ufrr
+Feature,"140 km S of Unalaska, Alaska",1796400384554,aka2026xzrpmj,reviewed,a2026xzrpmj
+Feature,"146 km S of Unalaska, Alaska",1796399843402,aka2026xzrhoq,reviewed,a2026xzrhoq
+Feature,"142 km S of Unalaska, Alaska",1796399467854,aka2026xzrceh,reviewed,a2026xzrceh
+Feature,"149 km S of Unalaska, Alaska",1796399257927,aka2026xzqziq,reviewed,a2026xzqziq
+Feature,"15 km N of Hamilton City, CA",1796398649330,nc75473631,reviewed,75473631
+Feature,"161 km SSE of Nikolski, Alaska",1796398602430,aka2026xzqptr,reviewed,a2026xzqptr
+Feature,"37 km W of Adak, Alaska",1796398540003,us6000ufrv,reviewed,6000ufrv
+Feature,"113 km ESE of Akutan, Alaska",1796395924758,aka2026xzpdbt,reviewed,a2026xzpdbt
+Feature,"36 km W of Adak, Alaska",1796395883554,us6000ufw8,reviewed,6000ufw8
+Feature,"97 km S of Nikolski, Alaska",1796395835915,aka2026xzpbvr,reviewed,a2026xzpbvr
+Feature,"37 km W of Adak, Alaska",1796395760227,us6000ufrj,reviewed,6000ufrj
+Feature,"136 km S of Unalaska, Alaska",1796394205327,aka2026xzoeed,reviewed,a2026xzoeed
+Feature,"73 km SSW of Atka, Alaska",1796394132853,us6000ufyj,reviewed,6000ufyj
+Feature,"231 km SE of Chiniak, Alaska",1796394008886,us6000ufrw,reviewed,6000ufrw
+Feature,"37 km W of Adak, Alaska",1796393210027,us6000ufry,reviewed,6000ufry
+Feature,"15 km S of Ponce, Puerto Rico",1796392873280,pr71540803,reviewed,71540803
+Feature,"35 km W of Adak, Alaska",1796391963946,us6000ufrb,reviewed,6000ufrb
+Feature,"230 km ESE of Attu Station, Alaska",1796391492582,us6000ufyd,reviewed,6000ufyd
+Feature,"270 km ESE of Attu Station, Alaska",1796390006511,us6000ufrh,reviewed,6000ufrh
+Feature,"113 km WNW of Lata, Solomon Islands",1796388444141,us6000uflx,reviewed,6000uflx
+Feature,"107 km SSE of False Pass, Alaska",1796387857885,aka2026xzkqjx,reviewed,a2026xzkqjx
+Feature,"116 km SSW of Adak, Alaska",1796387136430,aka2026xzkgap,reviewed,a2026xzkgap
+Feature,"147 km S of Unalaska, Alaska",1796386251509,aka2026xzjtgo,reviewed,a2026xzjtgo
+Feature,"141 km S of Unalaska, Alaska",1796385188108,aka2026xzjdhd,reviewed,a2026xzjdhd
+Feature,"298 km ESE of Attu Station, Alaska",1796383370586,aka2026xzidpe,reviewed,a2026xzidpe
+Feature,"97 km SE of Akutan, Alaska",1796383367797,aka2026xzidpd,reviewed,a2026xzidpd
+Feature,"289 km ESE of Attu Station, Alaska",1796382893135,aka2026xzhwsa,reviewed,a2026xzhwsa
+Feature,west of Macquarie Island,1796382427348,us6000ufli,reviewed,6000ufli
+Feature,"76 km SE of Akutan, Alaska",1796381117651,aka2026xzgwvz,reviewed,a2026xzgwvz
+Feature,"278 km ESE of Attu Station, Alaska",1796380685986,aka2026xzgqwx,reviewed,a2026xzgqwx
+Feature,"134 km S of Unalaska, Alaska",1796379895898,aka2026xzgfec,reviewed,a2026xzgfec
+Feature,"279 km ESE of Attu Station, Alaska",1796379657658,aka2026xzgbyh,reviewed,a2026xzgbyh
+Feature,"61 km SSW of Nikolski, Alaska",1796379328585,aka2026xzfxfy,reviewed,a2026xzfxfy
+Feature,"143 km S of Unalaska, Alaska",1796378946213,aka2026xzfrqs,reviewed,a2026xzfrqs
+Feature,"129 km SE of Nikolski, Alaska",1796378605816,aka2026xzfmwu,reviewed,a2026xzfmwu
+Feature,"121 km SSW of Adak, Alaska",1796377321016,aka2026xzeudc,reviewed,a2026xzeudc
+Feature,"140 km S of Unalaska, Alaska",1796376789680,aka2026xzemll,reviewed,a2026xzemll
+Feature,South Sandwich Islands region,1796375888230,us6000ufl5,reviewed,6000ufl5
+Feature,"122 km SSE of Old Harbor, Alaska",1796372612935,aka2026xzcejn,reviewed,a2026xzcejn
+Feature,"21 km NNE of Miches, Dominican Republic",1796371812510,pr2026338000,reviewed,2026338000
+Feature,"80 km S of Port Graham, Alaska",1796371583127,aka2026xzbpfu,reviewed,a2026xzbpfu
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796369199606,aka2026xzaguu,reviewed,a2026xzaguu
+Feature,"140 km S of Unalaska, Alaska",1796368476578,aka2026xyzwht,reviewed,a2026xyzwht
+Feature,"7 km ESE of Mazo Cruz, Peru",1796366095847,us6000ufka,reviewed,6000ufka
+Feature,"59 km N of Tierras Nuevas Poniente, Puerto Rico",1796365721790,pr71540778,reviewed,71540778
+Feature,"36 km W of Adak, Alaska",1796364178657,aka2026xyxmgf,reviewed,a2026xyxmgf
+Feature,"140 km S of Unalaska, Alaska",1796363777846,aka2026xyxgko,reviewed,a2026xyxgko
+Feature,"128 km S of Unalaska, Alaska",1796363699096,aka2026xyxfis,reviewed,a2026xyxfis
+Feature,"144 km S of Unalaska, Alaska",1796363675361,aka2026xyxfdr,reviewed,a2026xyxfdr
+Feature,"26 km NW of Ocotillo, CA",1796363344330,ci41585184,reviewed,41585184
+Feature,"144 km S of Unalaska, Alaska",1796362774324,aka2026xywrxl,reviewed,a2026xywrxl
+Feature,"15 km E of Halibut Cove, Alaska",1796362678100,aka2026xywqok,reviewed,a2026xywqok
+Feature,"141 km S of Unalaska, Alaska",1796362464702,aka2026xywnlf,reviewed,a2026xywnlf
+Feature,"139 km S of Unalaska, Alaska",1796360781251,aka2026xyvohm,reviewed,a2026xyvohm
+Feature,"143 km S of Unalaska, Alaska",1796360476660,aka2026xyvksq,reviewed,a2026xyvksq
+Feature,"36 km W of Adak, Alaska",1796360314689,aka2026xyvikk,reviewed,a2026xyvikk
+Feature,"133 km S of Unalaska, Alaska",1796360273700,aka2026xyvhwl,reviewed,a2026xyvhwl
+Feature,"141 km S of Unalaska, Alaska",1796359882642,aka2026xyvcdn,reviewed,a2026xyvcdn
+Feature,"294 km ESE of Attu Station, Alaska",1796359531369,aka2026xyuxdu,reviewed,a2026xyuxdu
+Feature,"129 km S of Unalaska, Alaska",1796359496140,aka2026xyuwwc,reviewed,a2026xyuwwc
+Feature,"237 km WSW of Adak, Alaska",1796359033323,aka2026xyupxe,reviewed,a2026xyupxe
+Feature,"234 km WSW of Adak, Alaska",1796358609867,aka2026xyujtu,reviewed,a2026xyujtu
+Feature,"131 km S of Unalaska, Alaska",1796358596702,aka2026xyujov,reviewed,a2026xyujov
+Feature,"99 km E of Chignik, Alaska",1796357737160,aka2026xytxck,reviewed,a2026xytxck
+Feature,"123 km S of Unalaska, Alaska",1796357053063,aka2026xytnif,reviewed,a2026xytnif
+Feature,"295 km ESE of Attu Station, Alaska",1796357004720,aka2026xytmon,reviewed,a2026xytmon
+Feature,"133 km S of Unalaska, Alaska",1796356798338,aka2026xytiyg,reviewed,a2026xytiyg
+Feature,"141 km S of Unalaska, Alaska",1796356739699,aka2026xytith,reviewed,a2026xytith
+Feature,"32 km NNE of Four Mile Road, Alaska",1796356630715,aka2026xytheo,reviewed,a2026xytheo
+Feature,"130 km S of Unalaska, Alaska",1796355652792,aka2026xystan,reviewed,a2026xystan
+Feature,"139 km S of Unalaska, Alaska",1796355244810,aka2026xysndq,reviewed,a2026xysndq
+Feature,"138 km S of Unalaska, Alaska",1796355202872,aka2026xysmnw,reviewed,a2026xysmnw
+Feature,"137 km S of Unalaska, Alaska",1796355169617,aka2026xyslgc,reviewed,a2026xyslgc
+Feature,"131 km S of Unalaska, Alaska",1796354997307,aka2026xysjqk,reviewed,a2026xysjqk
+Feature,"143 km S of Unalaska, Alaska",1796354950767,aka2026xysiul,reviewed,a2026xysiul
+Feature,"121 km S of Unalaska, Alaska",1796354601690,us6000ufjc,reviewed,6000ufjc
+Feature,"8 km NNW of Akhiok, Alaska",1796354216072,aka2026xyryhb,reviewed,a2026xyryhb
+Feature,"140 km S of Unalaska, Alaska",1796353383773,aka2026xyrmev,reviewed,a2026xyrmev
+Feature,"120 km ENE of Hihifo, Tonga",1796352261653,us6000ufj9,reviewed,6000ufj9
+Feature,"32 km NNE of Akutan, Alaska",1796348844485,us6000ufix,reviewed,6000ufix
+Feature,"4 km ENE of Villa Comaltitlán, Mexico",1796348154672,us6000ufin,reviewed,6000ufin
+Feature,"19 km WSW of Salamatof, Alaska",1796347551340,aka2026xyofzn,reviewed,a2026xyofzn
+Feature,"267 km WSW of Adak, Alaska",1796346689605,us6000ufiu,reviewed,6000ufiu
+Feature,"20 km NNW of Kumköy, Turkey",1796345832188,us6000ufi6,reviewed,6000ufi6
+Feature,"22 km SW of Jal, New Mexico",1796344763653,tx2026xuranv,reviewed,2026xuranv
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796344574071,us6000ufit,reviewed,6000ufit
+Feature,"252 km ESE of Attu Station, Alaska",1796342631363,us6000ufiq,reviewed,6000ufiq
+Feature,"68 km SSE of Adak, Alaska",1796342262758,aka2026xylhny,reviewed,a2026xylhny
+Feature,"65 km SSE of Adak, Alaska",1796342028450,aka2026xyledx,reviewed,a2026xyledx
+Feature,Fiji region,1796340490017,us6000ufh6,reviewed,6000ufh6
+Feature,"267 km ESE of Attu Station, Alaska",1796339247086,us6000ufh8,reviewed,6000ufh8
+Feature,"264 km WSW of Adak, Alaska",1796337906409,us6000ufhi,reviewed,6000ufhi
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796336853926,us6000ufik,reviewed,6000ufik
+Feature,"22 km SW of Jal, New Mexico",1796335677085,tx2026xumabh,reviewed,2026xumabh
+Feature,"275 km ESE of Attu Station, Alaska",1796333875568,us6000ufg9,reviewed,6000ufg9
+Feature,"69 km SSW of Adak, Alaska",1796332539203,aka2026xyfxap,reviewed,a2026xyfxap
+Feature,"22 km SW of Jal, New Mexico",1796331414111,tx2026xujnxf,reviewed,2026xujnxf
+Feature,"27 km NW of Ocotillo, CA",1796331402400,ci41584968,reviewed,41584968
+Feature,"27 km NW of Ocotillo, CA",1796330642880,ci41584920,reviewed,41584920
+Feature,"234 km W of Adak, Alaska",1796330494379,aka2026xyetlr,reviewed,a2026xyetlr
+Feature,"27 km NW of Ocotillo, CA",1796330100790,ci41584912,reviewed,41584912
+Feature,"7 km WSW of Manhattan Beach, CA",1796329468170,ci41584872,reviewed,41584872
+Feature,"27 km NW of Ocotillo, CA",1796329344340,ci41584856,reviewed,41584856
+Feature,"235 km WSW of Adak, Alaska",1796329009468,aka2026xydyay,reviewed,a2026xydyay
+Feature,"263 km WSW of Adak, Alaska",1796328665302,aka2026xydtax,reviewed,a2026xydtax
+Feature,"114 km ESE of Akutan, Alaska",1796328504819,aka2026xydqrn,reviewed,a2026xydqrn
+Feature,"7 km WSW of Manhattan Beach, CA",1796328350510,ci41584824,reviewed,41584824
+Feature,"9 km NW of Pinnacles, CA",1796326613170,nc75473291,automatic,75473291
+Feature,"288 km ESE of Attu Station, Alaska",1796326445031,aka2026xycnop,reviewed,a2026xycnop
+Feature,"125 km SSW of False Pass, Alaska",1796326300645,aka2026xyckwz,reviewed,a2026xyckwz
+Feature,"48 km SSW of Nanwalek, Alaska",1796326136632,aka2026xycimv,reviewed,a2026xycimv
+Feature,"234 km WSW of Adak, Alaska",1796326107362,aka2026xycica,reviewed,a2026xycica
+Feature,"72 km WSW of Buala, Solomon Islands",1796325914899,us6000ufem,reviewed,6000ufem
+Feature,"67 km SE of Adak, Alaska",1796325221509,aka2026xybvhc,reviewed,a2026xybvhc
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796325164224,aka2026xybukp,reviewed,a2026xybukp
+Feature,"122 km SSW of False Pass, Alaska",1796324060751,aka2026xybeje,reviewed,a2026xybeje
+Feature,"75 km SW of Unalaska, Alaska",1796321779672,aka2026xxzxoa,reviewed,a2026xxzxoa
+Feature,"263 km ESE of Attu Station, Alaska",1796321411295,aka2026xxzsey,reviewed,a2026xxzsey
+Feature,southeast Indian Ridge,1796321257231,us6000ug3g,reviewed,6000ug3g
+Feature,"121 km SSW of False Pass, Alaska",1796319780690,aka2026xxyuqq,reviewed,a2026xxyuqq
+Feature,"7 km WNW of Tonosí, Panama",1796319772208,us6000ufdw,reviewed,6000ufdw
+Feature,"105 km E of Nikolski, Alaska",1796316049331,aka2026xxwskg,reviewed,a2026xxwskg
+Feature,"196 km NW of Oula Xiuma, China",1796315823844,us6000ufbq,reviewed,6000ufbq
+Feature,"22 km WSW of Patterson, CA",1796314557750,nc75473186,automatic,75473186
+Feature,Tonga region,1796313791090,us6000ufbh,reviewed,6000ufbh
+Feature,south of the Fiji Islands,1796313189723,us6000ufbf,reviewed,6000ufbf
+Feature,"280 km ESE of Attu Station, Alaska",1796313094006,us6000ufe3,reviewed,6000ufe3
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796312839279,us6000ufe2,reviewed,6000ufe2
+Feature,"109 km SE of Ugashik, Alaska",1796312277205,aka2026xxuqdc,reviewed,a2026xxuqdc
+Feature,"23 km NNE of Carrizales, Puerto Rico",1796311507440,pr71540743,reviewed,71540743
+Feature,"47 km W of Petrolia, CA",1796311339830,nc75473166,automatic,75473166
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796310817453,us6000ufdz,reviewed,6000ufdz
+Feature,"235 km WSW of Adak, Alaska",1796310404572,us6000ufff,reviewed,6000ufff
+Feature,"43 km W of Petrolia, CA",1796309854100,nc75473151,automatic,75473151
+Feature,northern Mid-Atlantic Ridge,1796309183843,us6000uflv,reviewed,6000uflv
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796308781180,us6000uffe,reviewed,6000uffe
+Feature,northern Mid-Atlantic Ridge,1796307306366,us6000ufb4,reviewed,6000ufb4
+Feature,"260 km WSW of Adak, Alaska",1796306708515,us6000uffc,reviewed,6000uffc
+Feature,"278 km SE of Chignik, Alaska",1796306486979,us6000ufdx,reviewed,6000ufdx
+Feature,"278 km ESE of Attu Station, Alaska",1796305749928,us6000ufij,reviewed,6000ufij
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796305293745,us6000ufig,reviewed,6000ufig
+Feature,"292 km ESE of Attu Station, Alaska",1796303920066,us6000ufdu,reviewed,6000ufdu
+Feature,"56 km SW of Cordova, Alaska",1796302452918,aka2026xxpegg,reviewed,a2026xxpegg
+Feature,"267 km WSW of Adak, Alaska",1796302038226,aka2026xxoygh,reviewed,a2026xxoygh
+Feature,"264 km WSW of Adak, Alaska",1796300736200,aka2026xxofpy,reviewed,a2026xxofpy
+Feature,"294 km ESE of Attu Station, Alaska",1796299670772,aka2026xxnqaz,reviewed,a2026xxnqaz
+Feature,"21 km ESE of Tosya, Turkey",1796299301826,us6000ufap,reviewed,6000ufap
+Feature,"291 km ESE of Attu Station, Alaska",1796299138914,aka2026xxnije,reviewed,a2026xxnije
+Feature,"265 km WSW of Adak, Alaska",1796298408339,aka2026xxmxuv,reviewed,a2026xxmxuv
+Feature,"64 km NNW of Ende, Indonesia",1796297528646,us6000ufaj,reviewed,6000ufaj
+Feature,"266 km WSW of Adak, Alaska",1796296660247,aka2026xxlynq,reviewed,a2026xxlynq
+Feature,"262 km WSW of Adak, Alaska",1796295588966,us6000ufaf,reviewed,6000ufaf
+Feature,"89 km SSE of King Cove, Alaska",1796295041417,aka2026xxlbdy,reviewed,a2026xxlbdy
+Feature,"288 km ESE of Attu Station, Alaska",1796291352066,aka2026xxjaaa,reviewed,a2026xxjaaa
+Feature,"147 km WSW of Puerto Madero, Mexico",1796290872195,us6000ufa4,reviewed,6000ufa4
+Feature,Mariana Islands region,1796288082853,us6000ufa2,reviewed,6000ufa2
+Feature,"280 km ESE of Attu Station, Alaska",1796284945301,aka2026xxflgg,reviewed,a2026xxflgg
+Feature,"88 km SSW of False Pass, Alaska",1796284015543,aka2026xxexur,reviewed,a2026xxexur
+Feature,"58 km N of Charlotte Amalie, U.S. Virgin Islands",1796283840520,pr71540718,reviewed,71540718
+Feature,"299 km ESE of Attu Station, Alaska",1796283537951,aka2026xxeqxw,reviewed,a2026xxeqxw
+Feature,"95 km SSW of Urakawa, Japan",1796283463410,us6000uf9v,reviewed,6000uf9v
+Feature,"109 km E of Chignik, Alaska",1796282855038,aka2026xxehap,reviewed,a2026xxehap
+Feature,"59 km E of Sand Point, Alaska",1796282578358,aka2026xxedbk,reviewed,a2026xxedbk
+Feature,"234 km WSW of Adak, Alaska",1796281579394,aka2026xxdopl,reviewed,a2026xxdopl
+Feature,"241 km WSW of Adak, Alaska",1796281435624,aka2026xxdmbp,reviewed,a2026xxdmbp
+Feature,"148 km SW of Nikolski, Alaska",1796280877229,aka2026xxdell,reviewed,a2026xxdell
+Feature,"235 km WSW of Adak, Alaska",1796280805224,aka2026xxddkz,reviewed,a2026xxddkz
+Feature,"138 km S of Unalaska, Alaska",1796279669689,aka2026xxcmkx,reviewed,a2026xxcmkx
+Feature,"290 km ESE of Attu Station, Alaska",1796279668641,aka2026xxcmzr,reviewed,a2026xxcmzr
+Feature,"271 km ESE of Attu Station, Alaska",1796277273295,aka2026xxbejr,reviewed,a2026xxbejr
+Feature,"92 km SSE of Sand Point, Alaska",1796276446979,aka2026xxaskn,reviewed,a2026xxaskn
+Feature,"236 km WSW of Adak, Alaska",1796275067962,aka2026xwzymt,reviewed,a2026xwzymt
+Feature,"38 km SW of Ludlow, CA",1796274826790,ci41584664,reviewed,41584664
+Feature,"277 km ESE of Attu Station, Alaska",1796274221601,aka2026xwzmhb,reviewed,a2026xwzmhb
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796273131705,aka2026xwywny,reviewed,a2026xwywny
+Feature,"219 km WSW of Adak, Alaska",1796272935297,aka2026xwysyj,reviewed,a2026xwysyj
+Feature,"89 km SSE of Sand Point, Alaska",1796271636551,aka2026xwyayt,reviewed,a2026xwyayt
+Feature,"114 km SSE of Sand Point, Alaska",1796271611917,aka2026xwyawu,reviewed,a2026xwyawu
+Feature,"262 km SW of Adak, Alaska",1796271066760,aka2026xwxtll,reviewed,a2026xwxtll
+Feature,"0 km SSE of Honmachi, Japan",1796270508513,us6000uf98,reviewed,6000uf98
+Feature,"95 km SSE of Sand Point, Alaska",1796269672969,aka2026xwwyrv,reviewed,a2026xwwyrv
+Feature,"66 km S of Perryville, Alaska",1796269053812,aka2026xwwpsg,reviewed,a2026xwwpsg
+Feature,southeast of Easter Island,1796266625510,us6000uf91,reviewed,6000uf91
+Feature,"69 km ENE of Atka, Alaska",1796265891127,us6000uf96,reviewed,6000uf96
+Feature,"23 km SW of Oranjestad, Bonaire, Saint Eustatius and Saba ",1796265683855,us6000uf8v,reviewed,6000uf8v
+Feature,"48 km NNE of Eimeo, Australia",1796264486119,us6000uf8t,reviewed,6000uf8t
+Feature,"298 km ESE of Attu Station, Alaska",1796261988643,aka2026xwsrqi,reviewed,a2026xwsrqi
+Feature,"294 km ESE of Attu Station, Alaska",1796261481312,aka2026xwskef,reviewed,a2026xwskef
+Feature,"10 km WNW of Salamatof, Alaska",1796259833506,aka2026xwrmji,reviewed,a2026xwrmji
+Feature,"25 km W of Puerto Madero, Mexico",1796259748334,us6000uf8m,reviewed,6000uf8m
+Feature,"90 km NW of Yakutat, Alaska",1796258588241,aka2026xwquka,reviewed,a2026xwquka
+Feature,"287 km ESE of Attu Station, Alaska",1796258346116,aka2026xwqqwf,reviewed,a2026xwqqwf
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796257770034,aka2026xwqinu,reviewed,a2026xwqinu
+Feature,"79 km SSE of King Cove, Alaska",1796257088794,us6000ufed,reviewed,6000ufed
+Feature,"271 km ESE of Attu Station, Alaska",1796256957282,us6000ufec,reviewed,6000ufec
+Feature,"91 km SW of Atka, Alaska",1796256664974,us6000uf88,reviewed,6000uf88
+Feature,south of the Kermadec Islands,1796255251948,us6000uf7v,reviewed,6000uf7v
+Feature,"114 km ESE of Akutan, Alaska",1796254831041,aka2026xwosbi,reviewed,a2026xwosbi
+Feature,"286 km W of Adak, Alaska",1796252720418,aka2026xwnnoj,reviewed,a2026xwnnoj
+Feature,"235 km WSW of Adak, Alaska",1796251028796,aka2026xwmpcs,reviewed,a2026xwmpcs
+Feature,"237 km WSW of Adak, Alaska",1796249798487,aka2026xwlxiu,reviewed,a2026xwlxiu
+Feature,"235 km W of Adak, Alaska",1796249588958,us6000uf7l,reviewed,6000uf7l
+Feature,"235 km WSW of Adak, Alaska",1796249472903,aka2026xwlsqe,reviewed,a2026xwlsqe
+Feature,"111 km ESE of Akutan, Alaska",1796249317619,aka2026xwlqjf,reviewed,a2026xwlqjf
+Feature,"236 km WSW of Adak, Alaska",1796249226846,us6000uf7j,reviewed,6000uf7j
+Feature,"236 km WSW of Adak, Alaska",1796249094918,us6000uf7g,reviewed,6000uf7g
+Feature,"237 km WSW of Adak, Alaska",1796248061917,us6000uf6s,reviewed,6000uf6s
+Feature,"282 km ESE of Attu Station, Alaska",1796245379457,us6000uf79,reviewed,6000uf79
+Feature,"103 km SE of Akutan, Alaska",1796242770488,aka2026xwhztu,reviewed,a2026xwhztu
+Feature,"192 km NW of Tobelo, Indonesia",1796242030219,us6000uf62,reviewed,6000uf62
+Feature,"276 km ESE of Attu Station, Alaska",1796241755636,aka2026xwhlct,reviewed,a2026xwhlct
+Feature,"286 km ESE of Attu Station, Alaska",1796241686692,aka2026xwhkpn,reviewed,a2026xwhkpn
+Feature,"294 km ESE of Attu Station, Alaska",1796241452771,aka2026xwhgtd,reviewed,a2026xwhgtd
+Feature,"33 km SSE of Denali National Park, Alaska",1796238450946,aka2026xwfnxq,reviewed,a2026xwfnxq
+Feature,"166 km SSW of ‘Ohonua, Tonga",1796238344330,us6000uf5f,reviewed,6000uf5f
+Feature,"44 km N of Karluk, Alaska",1796237510082,aka2026xwfbtl,reviewed,a2026xwfbtl
+Feature,"285 km ESE of Attu Station, Alaska",1796236024883,aka2026xwegig,reviewed,a2026xwegig
+Feature,southern Mid-Atlantic Ridge,1796235621809,us6000uf4y,reviewed,6000uf4y
+Feature,"283 km ESE of Attu Station, Alaska",1796234857020,aka2026xwdpmd,reviewed,a2026xwdpmd
+Feature,"58 km WSW of Nikolski, Alaska",1796234663525,aka2026xwdmqb,reviewed,a2026xwdmqb
+Feature,"55 km W of Nikolski, Alaska",1796234642955,aka2026xwdmif,reviewed,a2026xwdmif
+Feature,"30 km S of Mulatupo, Panama",1796233512082,us6000uf4v,reviewed,6000uf4v
+Feature,"277 km ESE of Attu Station, Alaska",1796232549928,aka2026xwcibj,reviewed,a2026xwcibj
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796231015699,aka2026xwblxm,reviewed,a2026xwblxm
+Feature,West Chile Rise,1796230264571,us6000uf4e,reviewed,6000uf4e
+Feature,"290 km ESE of Attu Station, Alaska",1796229375681,aka2026xwaoef,reviewed,a2026xwaoef
+Feature,"13 km SSE of Pearsall, Texas",1796228726040,tx2026xseyav,reviewed,2026xseyav
+Feature,"261 km ESE of Attu Station, Alaska",1796227974537,aka2026xvztzo,reviewed,a2026xvztzo
+Feature,"141 km WSW of Adak, Alaska",1796227940564,aka2026xvzthi,reviewed,a2026xvzthi
+Feature,"273 km ESE of Attu Station, Alaska",1796227240736,aka2026xvzjiv,reviewed,a2026xvzjiv
+Feature,"171 km NW of Tobelo, Indonesia",1796227177071,us6000uf3p,reviewed,6000uf3p
+Feature,"285 km ESE of Attu Station, Alaska",1796226963591,aka2026xvzfjm,reviewed,a2026xvzfjm
+Feature,"64 km N of Chickaloon, Alaska",1796226363432,aka2026xvywrc,reviewed,a2026xvywrc
+Feature,"269 km ESE of Attu Station, Alaska",1796225936048,aka2026xvyqtf,reviewed,a2026xvyqtf
+Feature,"290 km ESE of Attu Station, Alaska",1796225837856,aka2026xvypca,reviewed,a2026xvypca
+Feature,"285 km ESE of Attu Station, Alaska",1796225795572,aka2026xvyolw,reviewed,a2026xvyolw
+Feature,"106 km SSE of Sand Point, Alaska",1796225621818,aka2026xvymay,reviewed,a2026xvymay
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796223163941,aka2026xvxclh,reviewed,a2026xvxclh
+Feature,"264 km ESE of Attu Station, Alaska",1796222615276,aka2026xvwupm,reviewed,a2026xvwupm
+Feature,"57 km SSW of Skwentna, Alaska",1796222378748,aka2026xvwqnl,reviewed,a2026xvwqnl
+Feature,"264 km ESE of Attu Station, Alaska",1796222128722,aka2026xvwnpq,reviewed,a2026xvwnpq
+Feature,"74 km E of Atka, Alaska",1796221851711,aka2026xvwjnc,reviewed,a2026xvwjnc
+Feature,"70 km SW of Adak, Alaska",1796221362213,aka2026xvwckj,reviewed,a2026xvwckj
+Feature,"277 km ESE of Attu Station, Alaska",1796221354946,aka2026xvwckg,reviewed,a2026xvwckg
+Feature,northern Mid-Atlantic Ridge,1796220814423,us6000uflq,reviewed,6000uflq
+Feature,"284 km ESE of Attu Station, Alaska",1796220808097,aka2026xvvunu,reviewed,a2026xvvunu
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796219748471,aka2026xvvfaj,reviewed,a2026xvvfaj
+Feature,"224 km SE of Chiniak, Alaska",1796217819275,aka2026xvubtq,reviewed,a2026xvubtq
+Feature,"21 km W of Pariaman, Indonesia",1796217468163,us6000uf1n,reviewed,6000uf1n
+Feature,"291 km ESE of Attu Station, Alaska",1796216747210,aka2026xvtnxh,reviewed,a2026xvtnxh
+Feature,"63 km E of Pedro Bay, Alaska",1796214087872,aka2026xvsbgx,reviewed,a2026xvsbgx
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796213387762,aka2026xvrree,reviewed,a2026xvrree
+Feature,"14 km E of Naalehu, Hawaii",1796213067610,hv75079177,reviewed,75079177
+Feature,"40 km SSE of Severo-Kuril’sk, Russia",1796209650222,us6000uf17,reviewed,6000uf17
+Feature,"17 km WNW of Teshio, Japan",1796208910840,us6000uf16,reviewed,6000uf16
+Feature,"69 km ENE of Atka, Alaska",1796207809197,aka2026xvoooe,reviewed,a2026xvoooe
+Feature,"82 km NW of Ternate, Indonesia",1796207602970,us6000uf0z,reviewed,6000uf0z
+Feature,"276 km ESE of Attu Station, Alaska",1796207580281,aka2026xvoley,reviewed,a2026xvoley
+Feature,"75 km SE of Iwaki, Japan",1796207425853,us6000uf10,reviewed,6000uf10
+Feature,"225 km E of Kuril’sk, Russia",1796205701758,us6000uf0v,reviewed,6000uf0v
+Feature,"70 km ENE of Atka, Alaska",1796204907698,aka2026xvmypz,reviewed,a2026xvmypz
+Feature,"72 km ENE of Atka, Alaska",1796204747133,aka2026xvmwca,reviewed,a2026xvmwca
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796204681292,aka2026xvmvmr,reviewed,a2026xvmvmr
+Feature,"72 km ENE of Atka, Alaska",1796204533420,aka2026xvmtfj,reviewed,a2026xvmtfj
+Feature,"293 km ESE of Attu Station, Alaska",1796202783401,aka2026xvlrvp,reviewed,a2026xvlrvp
+Feature,"3 km NW of Little America, Wyoming",1796202437600,uu80166951,reviewed,80166951
+Feature,"297 km ESE of Attu Station, Alaska",1796202295350,aka2026xvlmwk,reviewed,a2026xvlmwk
+Feature,"263 km WSW of Adak, Alaska",1796201167748,aka2026xvkwpb,reviewed,a2026xvkwpb
+Feature,"30 km NW of San Antonio, Puerto Rico",1796200647680,pr71540628,reviewed,71540628
+Feature,"285 km ESE of Attu Station, Alaska",1796199528931,aka2026xvjyzw,reviewed,a2026xvjyzw
+Feature,"284 km ESE of Attu Station, Alaska",1796198687910,us6000uf42,reviewed,6000uf42
+Feature,"267 km ESE of Attu Station, Alaska",1796198014488,aka2026xvjdcl,reviewed,a2026xvjdcl
+Feature,"70 km E of Atka, Alaska",1796197965474,aka2026xvjchp,reviewed,a2026xvjchp
+Feature,"290 km ESE of Attu Station, Alaska",1796197666183,aka2026xvixzb,reviewed,a2026xvixzb
+Feature,"88 km SE of Adak, Alaska",1796197367365,aka2026xvitpv,reviewed,a2026xvitpv
+Feature,"30 km NW of San Antonio, Puerto Rico",1796195754200,pr71540618,reviewed,71540618
+Feature,"92 km SE of King Cove, Alaska",1796195635586,aka2026xvhura,reviewed,a2026xvhura
+Feature,"51 km NW of Isangel, Vanuatu",1796194912301,us6000uf06,reviewed,6000uf06
+Feature,"283 km ESE of Attu Station, Alaska",1796194492926,aka2026xvhedc,reviewed,a2026xvhedc
+Feature,"264 km WSW of Adak, Alaska",1796193838132,us6000uf04,reviewed,6000uf04
+Feature,"287 km ESE of Attu Station, Alaska",1796193777893,aka2026xvgtuf,reviewed,a2026xvgtuf
+Feature,"264 km WSW of Adak, Alaska",1796192916720,us6000uf01,reviewed,6000uf01
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796191425382,aka2026xvfltd,reviewed,a2026xvfltd
+Feature,"71 km N of Isangel, Vanuatu",1796191363034,us6000uezw,reviewed,6000uezw
+Feature,"51 km E of Yakutat, Alaska",1796188716354,aka2026xvdyvz,reviewed,a2026xvdyvz
+Feature,"298 km ESE of Attu Station, Alaska",1796188522047,aka2026xvdvvh,reviewed,a2026xvdvvh
+Feature,"9 km NW of Point MacKenzie, Alaska",1796188155116,aka2026xvdqji,reviewed,a2026xvdqji
+Feature,"293 km ESE of Attu Station, Alaska",1796187365821,aka2026xvdfhz,reviewed,a2026xvdfhz
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796185940718,aka2026xvcknj,reviewed,a2026xvcknj
+Feature,"43 km SE of Yilan, Taiwan",1796185938484,us6000uezb,reviewed,6000uezb
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796185709444,aka2026xvchem,reviewed,a2026xvchem
+Feature,"156 km S of Severo-Kuril’sk, Russia",1796184647885,us6000uez8,reviewed,6000uez8
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796184411844,us6000uezq,reviewed,6000uezq
+Feature,"26 km N of Atka, Alaska",1796181537404,aka2026xuzyti,reviewed,a2026xuzyti
+Feature,"40 km WNW of Kirakira, Solomon Islands",1796181527226,us6000ueyv,reviewed,6000ueyv
+Feature,"150 km E of Kuril’sk, Russia",1796180311877,us6000ueys,reviewed,6000ueys
+Feature,"33 km WSW of Nanwalek, Alaska",1796180245806,aka2026xuzgkh,reviewed,a2026xuzgkh
+Feature,"299 km ESE of Attu Station, Alaska",1796180085319,us6000uez2,reviewed,6000uez2
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796179666446,us6000uez1,reviewed,6000uez1
+Feature,"294 km ESE of Attu Station, Alaska",1796178768486,us6000ufg2,reviewed,6000ufg2
+Feature,"96 km SSE of Sand Point, Alaska",1796177831539,us6000uez0,reviewed,6000uez0
+Feature,"285 km ESE of Attu Station, Alaska",1796177729307,us6000ueye,reviewed,6000ueye
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796177702039,aka2026xuxvlz,reviewed,a2026xuxvlz
+Feature,"266 km ESE of Attu Station, Alaska",1796177605169,us6000ueyt,reviewed,6000ueyt
+Feature,"55 km SE of Unalaska, Alaska",1796175286690,us6000uffv,reviewed,6000uffv
+Feature,"22 km S of Hihifo, Tonga",1796173583489,us6000uey8,reviewed,6000uey8
+Feature,"104 km N of Yakutat, Alaska",1796172271109,aka2026xuuuzw,reviewed,a2026xuuuzw
+Feature,"292 km ESE of Attu Station, Alaska",1796171160484,us6000uey3,reviewed,6000uey3
+Feature,"20 km WNW of Tyrma, Russia",1796171079898,us6000uey4,reviewed,6000uey4
+Feature,"26 km N of Shungnak, Alaska",1796171005075,aka2026xuucrw,reviewed,a2026xuucrw
+Feature,"12 km WSW of Avenal, CA",1796170818600,nc75472571,automatic,75472571
+Feature,"26 km NW of Ocotillo, CA",1796169577390,ci41584216,reviewed,41584216
+Feature,"90 km SE of King Cove, Alaska",1796168988167,us6000uf7h,reviewed,6000uf7h
+Feature,"269 km ESE of Attu Station, Alaska",1796167168853,us6000uey2,reviewed,6000uey2
+Feature,"250 km NE of Lospalos, Timor Leste",1796165809236,us6000uexn,reviewed,6000uexn
+Feature,"26 km NW of Ocotillo, CA",1796165576180,ci41584152,reviewed,41584152
+Feature,"282 km ESE of Attu Station, Alaska",1796165403332,us6000uey1,reviewed,6000uey1
+Feature,"284 km ESE of Attu Station, Alaska",1796163916962,us6000uexk,reviewed,6000uexk
+Feature,"180 km N of Hicks Bay, New Zealand",1796162124510,us6000ufau,reviewed,6000ufau
+Feature,"25 km E of Unalaska, Alaska",1796157503776,aka2026xumppi,reviewed,a2026xumppi
+Feature,"54 km S of Adak, Alaska",1796150748021,us6000uevw,reviewed,6000uevw
+Feature,"277 km ESE of Attu Station, Alaska",1796148664267,aka2026xuhrvv,reviewed,a2026xuhrvv
+Feature,"187 km NNW of Hihifo, Tonga",1796148170599,us6000ufaq,reviewed,6000ufaq
+Feature,"9 km ENE of Guaymate, Dominican Republic",1796147923840,pr2026335000,reviewed,2026335000
+Feature,"286 km ESE of Attu Station, Alaska",1796147226204,aka2026xugxgb,reviewed,a2026xugxgb
+Feature,"67 km NE of Cruz Bay, U.S. Virgin Islands",1796145314390,pr71540588,reviewed,71540588
+Feature,"12 km ESE of Chenega, Alaska",1796143591048,aka2026xuewnw,reviewed,a2026xuewnw
+Feature,"18 km S of Nixon, Texas",1796143110786,tx2026xqjqjd,reviewed,2026xqjqjd
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796140781743,us6000ueu4,reviewed,6000ueu4
+Feature,"281 km ESE of Attu Station, Alaska",1796140461672,us6000ueuh,reviewed,6000ueuh
+Feature,"281 km ESE of Attu Station, Alaska",1796140207257,aka2026xuczqi,reviewed,a2026xuczqi
+Feature,"21 km WSW of Denali Park, Alaska",1796138857459,aka2026xucgdc,reviewed,a2026xucgdc
+Feature,"13 km ESE of Bagadó, Colombia",1796138836225,us6000ueu0,reviewed,6000ueu0
+Feature,"275 km ESE of Attu Station, Alaska",1796136782010,aka2026xubcdj,reviewed,a2026xubcdj
+Feature,"269 km ESE of Attu Station, Alaska",1796136268170,aka2026xuaush,reviewed,a2026xuaush
+Feature,"164 km WSW of Adak, Alaska",1796132304230,us6000uf6p,reviewed,6000uf6p
+Feature,"261 km ESE of Attu Station, Alaska",1796131169897,aka2026xtxzat,reviewed,a2026xtxzat
+Feature,"73 km S of Shikotan, Russia",1796129568585,us6000uetq,reviewed,6000uetq
+Feature,"294 km ESE of Attu Station, Alaska",1796128808941,us6000ueus,reviewed,6000ueus
+Feature,"288 km ESE of Attu Station, Alaska",1796127437918,aka2026xtvxcn,reviewed,a2026xtvxcn
+Feature,"12 km SW of Jal, New Mexico",1796127100015,tx2026xqaubj,reviewed,2026xqaubj
+Feature,"179 km WSW of Gorontalo, Indonesia",1796127097376,us6000uetj,reviewed,6000uetj
+Feature,"70 km E of Port Alsworth, Alaska",1796126832544,aka2026xtvolz,reviewed,a2026xtvolz
+Feature,"280 km ESE of Attu Station, Alaska",1796125731259,us6000uev4,reviewed,6000uev4
+Feature,northern Mid-Atlantic Ridge,1796123649173,us6000ufan,reviewed,6000ufan
+Feature,"14 km SE of Susitna North, Alaska",1796123072623,aka2026xttlxt,reviewed,a2026xttlxt
+Feature,"18 km SE of Silver Springs, Nevada",1796122238056,nn00927724,reviewed,00927724
+Feature,"19 km SE of Silver Springs, Nevada",1796122216648,nn00927725,reviewed,00927725
+Feature,"31 km NE of Codrington, Antigua and Barbuda",1796121131111,us6000uetn,reviewed,6000uetn
+Feature,"45 km ESE of Īlām, Iran",1796118987454,us6000uesx,reviewed,6000uesx
+Feature,"14 km SE of Perryville, Alaska",1796118488224,aka2026xtqxug,reviewed,a2026xtqxug
+Feature,"238 km SE of Chiniak, Alaska",1796118150158,us6000uesq,reviewed,6000uesq
+Feature,south of the Fiji Islands,1796117207046,us6000uesn,reviewed,6000uesn
+Feature,"285 km WNW of Bandon, Oregon",1796116035109,us6000uesm,reviewed,6000uesm
+Feature,"282 km ESE of Attu Station, Alaska",1796115939115,aka2026xtpmyd,reviewed,a2026xtpmyd
+Feature,"2 km ENE of The Geysers, CA",1796113814180,nc75472231,automatic,75472231
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796113601773,aka2026xtofdy,reviewed,a2026xtofdy
+Feature,"17 km SSE of Ackerly, Texas",1796113387541,tx2026xptflz,reviewed,2026xptflz
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796112824618,aka2026xtntxy,reviewed,a2026xtntxy
+Feature,"27 km NW of Albardón, Argentina",1796112233420,us6000ues7,reviewed,6000ues7
+Feature,West Chile Rise,1796111133540,us6000uf3n,reviewed,6000uf3n
+Feature,"21 km NNW of Maliana, Timor Leste",1796109646193,us6000ues2,reviewed,6000ues2
+Feature,"97 km SSE of King Cove, Alaska",1796109566941,aka2026xtlygd,reviewed,a2026xtlygd
+Feature,"17 km SSE of Ackerly, Texas",1796108692204,tx2026xpqqbu,reviewed,2026xpqqbu
+Feature,"17 km SSE of Ackerly, Texas",1796108575498,tx2026xpqmav,reviewed,2026xpqmav
+Feature,"265 km ESE of Attu Station, Alaska",1796104496929,aka2026xtjdst,reviewed,a2026xtjdst
+Feature,"262 km ESE of Attu Station, Alaska",1796103966214,aka2026xtivxp,reviewed,a2026xtivxp
+Feature,"276 km ESE of Attu Station, Alaska",1796103137485,us6000uerh,reviewed,6000uerh
+Feature,"10 km ENE of Skwentna, Alaska",1796102720144,aka2026xtidxk,reviewed,a2026xtidxk
+Feature,"76 km N of Tierras Nuevas Poniente, Puerto Rico",1796101609860,pr71540523,reviewed,71540523
+Feature,"273 km ESE of Attu Station, Alaska",1796100886358,aka2026xthdpn,reviewed,a2026xthdpn
+Feature,"30 km ESE of Serdar, Turkmenistan",1796096055543,us6000ueqp,reviewed,6000ueqp
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796094165167,us6000uerk,reviewed,6000uerk
+Feature,"299 km ESE of Attu Station, Alaska",1796094086326,us6000uerf,reviewed,6000uerf
+Feature,"45 km W of Anchor Point, Alaska",1796093739333,aka2026xtdedb,reviewed,a2026xtdedb
+Feature,"44 km W of Ollagüe, Chile",1796092922219,us6000ueqc,reviewed,6000ueqc
+Feature,Kermadec Islands region,1796092738456,us6000ueqh,reviewed,6000ueqh
+Feature,"297 km ESE of Attu Station, Alaska",1796092688970,aka2026xtcoyl,reviewed,a2026xtcoyl
+Feature,"91 km NW of Elfin Cove, Alaska",1796092233131,aka2026xtcirg,reviewed,a2026xtcirg
+Feature,"292 km ESE of Attu Station, Alaska",1796090933894,aka2026xtbpoz,reviewed,a2026xtbpoz
+Feature,"286 km ESE of Attu Station, Alaska",1796089435598,aka2026xtatyb,reviewed,a2026xtatyb
+Feature,"281 km ESE of Attu Station, Alaska",1796088917053,aka2026xtamlf,reviewed,a2026xtamlf
+Feature,"58 km NE of Camiña, Chile",1796088718936,us6000uepy,reviewed,6000uepy
+Feature,"297 km ESE of Attu Station, Alaska",1796087559689,us6000uere,reviewed,6000uere
+Feature,"287 km ESE of Attu Station, Alaska",1796085758413,aka2026xsysul,reviewed,a2026xsysul
+Feature,"288 km ESE of Attu Station, Alaska",1796084727628,aka2026xsydxd,reviewed,a2026xsydxd
+Feature,"275 km ESE of Attu Station, Alaska",1796082940615,us6000uepe,reviewed,6000uepe
+Feature,"297 km ESE of Attu Station, Alaska",1796082821855,aka2026xsxcjc,reviewed,a2026xsxcjc
+Feature,"292 km ESE of Attu Station, Alaska",1796082759698,aka2026xsxblt,reviewed,a2026xsxblt
+Feature,"259 km ESE of Attu Station, Alaska",1796082579498,aka2026xswywa,reviewed,a2026xswywa
+Feature,"268 km ESE of Attu Station, Alaska",1796081996734,us6000uep7,reviewed,6000uep7
+Feature,"121 km ESE of Pangai, Tonga",1796081377093,us6000ueny,reviewed,6000ueny
+Feature,"23 km ESE of Eagle Village, Alaska",1796077964458,us6000uen0,reviewed,6000uen0
+Feature,"278 km ESE of Attu Station, Alaska",1796076547895,aka2026xstpru,reviewed,a2026xstpru
+Feature,"285 km ESE of Attu Station, Alaska",1796075887128,aka2026xstgdn,reviewed,a2026xstgdn
+Feature,"13 km WSW of San Rafael del Yuma, Dominican Republic",1796075560900,pr2026334000,reviewed,2026334000
+Feature,South Sandwich Islands region,1796075557421,us6000uemg,reviewed,6000uemg
+Feature,"298 km ESE of Attu Station, Alaska",1796075189370,us6000uenr,reviewed,6000uenr
+Feature,"Rat Islands, Aleutian Islands, Alaska",1796074080357,aka2026xssgar,reviewed,a2026xssgar
+Feature,"295 km ESE of Attu Station, Alaska",1796072073002,aka2026xsrdal,reviewed,a2026xsrdal
+Feature,"273 km SE of Attu Station, Alaska",1796071551430,aka2026xsqvmm,reviewed,a2026xsqvmm
