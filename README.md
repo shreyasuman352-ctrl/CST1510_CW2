@@ -7,7 +7,7 @@ AlertQuake tracks recent earthquakes from an API and lets you ask questions abou
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 
-[Demo Video](https://link-to-video) 
+[Demo Video](https://1drv.ms/v/c/fae8147aa3f54106/IQDe5tXi0_g7Qql4ikNRM814AeklEtQdPpYXHzl1asXK2Pw?e=fep5bA) 
 
 <img src="docs/screenshot-dashboard.png" alt="Dashboard screenshot" width="800">
 
@@ -24,8 +24,8 @@ AlertQuake is a web app for exploring, managing, and asking questions about eart
 - **Secure login** – registration and sign-in with bcrypt-hashed passwords
 - **SQLite database** – full CRUD using parameterised queries
 - **Data page** – filters, metrics and charts built with Streamlit
-- **AI chat page** – ask questions about the data using *(name the AI service)*
-- **External data** – fetched and loaded automatically from *(API / CSV / web)*
+- **AI chat page** – ask questions about the data using *groq*
+- **External data** – fetched and loaded automatically from *API*
 
 ## Tech Stack
 
@@ -36,7 +36,7 @@ AlertQuake is a web app for exploring, managing, and asking questions about eart
 | Database | SQLite |
 | Security | bcrypt, Streamlit secrets |
 | Data | pandas, requests |
-| AI | *(e.g. OpenAI / Gemini API)* |
+| AI | *groq API* |
 
 ## Getting Started
 
@@ -65,7 +65,7 @@ API_KEY = "your-key-here"
 
 1. **Register** a new account and **log in**.
 2. Open the **Data** page to explore, filter and chart the data.
-3. Add, edit or delete records.
+3. Open the **Dashboard** page to add, edit or delete records.
 4. Open the **Chat AI** page to ask questions about the data.
 
 <img src="docs/screenshot-login.png" alt="Login page" width="400"> <img src="docs/screenshot-chat.png" alt="Chat AI page" width="400">
